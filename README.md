@@ -95,9 +95,6 @@ against its source before anyone has to trust it.**
 <img src="https://github-stats-extended.vercel.app/api?username=Bharathi-Senthil&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1026" alt="GitHub stats" height="165" />
 <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Bharathi-Senthil&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1026" alt="Top languages" height="165" />
 
-<br />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Bharathi-Senthil&theme=tokyo-night&hide_border=true&bg_color=0B1026&color=A78BFA&line=06B6D4&point=FFFFFF" alt="Contribution activity graph" width="100%" />
 
 </div>
 
